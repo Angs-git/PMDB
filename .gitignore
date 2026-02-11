@@ -1,0 +1,52 @@
+# Python / Django
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+*.sqlite3
+*.db
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/
+*.log
+local_settings.py
+
+# React / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Sensitive
+*.env
+.env
+secrets.py
+config.ini
+
+# Uploads (optional - uncomment if you don't want to track uploaded files)
+# uploads/
